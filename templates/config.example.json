@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/marcvergomagic/pocket-pull/main/config.schema.json",
+
+  "user_name": "Marc",
+  "vault_path": "/Users/marcvergo/Obsidian/Marc-Ideaverse",
+  "vault_name": "Marc-Ideaverse",
+
+  "timezone_label": "EDT",
+  "timezone_name": "America/New_York",
+  "dst_window": {
+    "label_summer": "EDT",
+    "label_winter": "EST",
+    "summer_start": "2026-03-08",
+    "summer_end": "2026-11-01"
+  },
+
+  "claude_bin": "/Users/YOU/.local/bin/claude",
+  "max_budget_usd": 7,
+  "model": "claude-opus-4-7",
+
+  "default_collections": ["[[Meetings]]", "[[HeyPocket]]"],
+
+  "pricing": {
+    "input_per_mtok": 15,
+    "output_per_mtok": 75
+  },
+
+  "corrections_file": "~/.claude/pocket-pull/meeting-corrections.json"
+}

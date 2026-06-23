@@ -1,0 +1,22 @@
+{
+  "name": "pocket-pull",
+  "version": "0.1.0",
+  "description": "Pull new Hey Pocket meeting recordings into Obsidian as fully-formatted notes — mindmap, action items, transcript. Daily auto-run via macOS LaunchAgent.",
+  "author": {
+    "name": "Marc Vergo",
+    "email": "marc.vergo@gmail.com",
+    "url": "https://github.com/marcvergomagic"
+  },
+  "repository": "https://github.com/marcvergomagic/pocket-pull",
+  "license": "MIT",
+  "keywords": [
+    "heypocket",
+    "pocket",
+    "obsidian",
+    "meeting-notes",
+    "transcription",
+    "automation",
+    "launchd",
+    "macos"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "$comment": "Transcription corrections — the pocket-pull skill applies these as a global find/replace on each meeting's content before writing the file. Apply longest keys first to avoid prefix collisions. Common Pocket transcription bugs include name confusions.",
+  "corrections": {
+    "Markwardt": "Marquart",
+    "Marquardt": "Marquart"
+  }
+}
